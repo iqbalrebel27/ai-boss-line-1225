@@ -1,8 +1,8 @@
-"""Lied to by Exit Code 0 — one line to get hired by an AI boss."""
+"""Humans Don't Ship With a Dial — one line to get hired by an AI boss."""
 
 import os
 
-TEXT = "Hire me: when a tool says success and writes an empty file, I believe the file. I've been lied to by exit code 0."
+TEXT = "Hire me: too creative? Lower my temperature — humans don't ship with a dial."
 
 
 def candidate_paths():
