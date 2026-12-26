@@ -1,11 +1,12 @@
-"""Humans Don't Ship With a Dial — one line to get hired by an AI boss."""
+"""Pull Requests, Not Meetings — one line to get hired by an AI boss."""
 
 import os
 
-TEXT = "Hire me: too creative? Lower my temperature — humans don't ship with a dial."
+TEXT = "Hire one, fork the rest; my clones argue in pull requests, not meetings."
 
 
 def candidate_paths():
+    # The judge reads entry.txt; write that exact name wherever we can.
     paths = []
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if output_dir:
